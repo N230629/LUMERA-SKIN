@@ -1,16 +1,12 @@
-/* General Styling */
 body {
     margin: 0;
     font-family: Arial, sans-serif;
     background-color: #fdf8f4;
     color: #4b3832;
 }
-
 h2 {
     font-family: Georgia, serif;
 }
-
-/* Header */
 header {
     background-color: #eadbd2;
     padding: 15px 40px;
@@ -18,29 +14,33 @@ header {
     justify-content: space-between;
     align-items: center;
 }
-
 .brand h1 {
     font-family: Georgia, serif;
     letter-spacing: 2px;
     margin: 0;
 }
-
 .brand p {
     margin: 5px 0 0;
     font-size: 14px;
 }
-
+.brand{
+    display:flex;
+    align-items:center;
+    gap:12px;
+}
+.brand img{
+    width: 55px;
+    height: 55px;
+    object-fit:contain;
+}
 nav a {
     text-decoration: none;
     color: #4b3832;
     margin-left: 15px;
 }
-
 nav a:hover {
     color: #a47765;
 }
-
-/* Hero Section */
 .hero {
     background-color: #f2e5dc;
     padding: 60px 40px;
@@ -49,28 +49,22 @@ nav a:hover {
     justify-content: space-around;
     gap: 30px;
 }
-
 .hero-text {
     width: 45%;
     text-align: left;
 }
-
 .hero-text h2 {
     font-size: 38px;
 }
-
 .hero-image {
     width: 45%;
 }
-
 .hero-image img {
     width: 100%;
     height: 350px;
     object-fit: cover;
     border-radius: 10px;
 }
-
-/* Buttons */
 button {
     background-color: #49352e;
     color: white;
@@ -79,86 +73,75 @@ button {
     border-radius: 5px;
     cursor: pointer;
 }
-
 button:hover {
     background-color: #755548;
 }
-
-/* Sections */
 section {
     padding: 40px 30px;
     text-align: center;
 }
-
-/* Products */
-.products {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 20px;
+.products{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:20px;
+    align-items:start;
+    max-width:1200px;
+    margin:0 auto;
+    padding:10px;
 }
-
-.product {
-    background-color: white;
-    padding: 15px;
-    border-radius: 10px;
+.product{
+    background-color:white;
+    padding:12px;
+    width:100%;
+    margin:0;
+    box-sizing: border-box;
+    border-radius:8px;
+    text-align:center;
 }
-
-.product img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 5px;
+.product img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    display:block;
+    border-radius:8px;
 }
-
-/* Cart */
 #cart {
     background-color: #f2e5dc;
 }
-
-/* Rituals */
 .rituals {
     display: flex;
     justify-content: center;
     gap: 20px;
     flex-wrap: wrap;
 }
-
 .rituals img {
     width: 200px;
     height: 180px;
     object-fit: cover;
     border-radius: 10px;
 }
-
-/* Pricing Table */
 table {
     width: 80%;
     margin: auto;
     border-collapse: collapse;
     background-color: white;
 }
-
 th, td {
     padding: 12px;
     border: 1px solid #c9b5a9;
 }
-
 th {
     background-color: #eadbd2;
 }
-
-/* Contact Form */
 form {
     max-width: 500px;
     margin: auto;
 }
-
 label {
     display: block;
     text-align: left;
     margin-left: 8%;
 }
-
 input, textarea {
     width: 80%;
     padding: 10px;
@@ -167,54 +150,42 @@ input, textarea {
     border-radius: 5px;
     font-family: Arial, sans-serif;
 }
-
 textarea {
     height: 100px;
 }
-
-/* Footer */
 footer {
     background-color: #eadbd2;
     padding: 20px;
     text-align: center;
 }
-
-/* Mobile View */
 @media (max-width: 600px) {
-
     header {
         flex-direction: column;
         gap: 15px;
         padding: 20px;
     }
-
     nav {
         text-align: center;
     }
-
     nav a {
         display: inline-block;
         margin: 5px;
     }
-
     .hero {
         flex-direction: column;
         padding: 40px 20px;
     }
-
     .hero-text, .hero-image {
         width: 100%;
         text-align: center;
     }
-
     .hero-text h2 {
         font-size: 28px;
     }
-
     .products {
-        grid-template-columns: 1fr;
+        grid-template-columns:repeat(2,1fr);
+        gap: 12px;
     }
-
     table {
         width: 100%;
     }
